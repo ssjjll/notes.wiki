@@ -1,13 +1,15 @@
 how to size a bet in a game?
 
-Kelly criterion
-bet a fixed fraction of capital in every game.
-the optimal value of the fraction is the one that makes the log return maximal.
+_Kelly criterion_
 
-when playing games for many times. log return is going to be a sum of log return of each game which is idd.
-log return is approximately normal when N is large, average ~ N, variance ~ N. 
+Bet a fixed fraction of capital in every game.
+The optimal fraction is the one that makes the log return maximal.
 
-In practical cases when return of each game is small, 
+_Why ?_
+
+When playing games for many times, log return is going to be a sum of log return of each game. Asymptotically it is exponential normal distribution where dev is much smaller than mean. 
+
+In practical when return of each game is small, 
 
 E(ln(1 + f * r)) ~ E(f * r - 0.5 * f^2 * r^2)
 
