@@ -1,4 +1,4 @@
-how to size a bet in a game?
+# how to size a bet if we play a single game for many times ?
 
 _Kelly criterion_
 
