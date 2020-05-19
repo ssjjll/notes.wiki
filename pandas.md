@@ -1,4 +1,4 @@
-### plots
+### plots, move legend to right
 ```python
 f = plt.figure()
 df.plot(ax=f.gca())
